@@ -1,0 +1,3 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,Currency,Revision
+900101,ITEM-C,Test item C,6,2011-01-06 10:00:00,1.99,10003,United Kingdom,GBP,1
+900101,ITEM-C,Test item C,9,2011-01-06 10:00:00,1.99,10003,United Kingdom,GBP,1

@@ -1,0 +1,17 @@
+# Real source dataset stays local — download per DATA_CARD.md (UCI, CC BY 4.0, 23.7 MB)
+data/raw/
+
+# Internal Persian owner material stays out of the public repo
+handoff/REPORT_FA.md
+handoff/r02_owner_guide_fa.pdf
+handoff/PROJECT_WALKTHROUGH_FA.pdf
+
+# Delivery bundles live outside the repo content (the owner pushes "Portfolio delivery" as the repo root)
+Portfolio delivery/
+Client handoff/
+
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

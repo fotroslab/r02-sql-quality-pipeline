@@ -1,0 +1,7 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,Currency,Revision
+900501,ITEM-J,Test item J,2,2011-01-10 14:00:00,10.0,10010,United Kingdom,GBP,1
+900502,ITEM-K,Test item K,3,2011-01-10 14:05:00,5.0,10011,United Kingdom,GBP,1
+900501,ITEM-J,Test item J,2,2011-01-10 14:00:00,10.0,10010,United Kingdom,GBP,1
+900502,ITEM-K,Test item K,7,2011-01-10 14:05:00,5.0,10011,United Kingdom,GBP,1
+900503,ITEM-L,Test item L,1,bad-date,9.99,10012,United Kingdom,GBP,1
+900504,ITEM-M,Test item M,4,2011-01-10 14:10:00,2.5,10013,Germany,EUR,1

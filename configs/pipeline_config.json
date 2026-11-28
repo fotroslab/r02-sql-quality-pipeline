@@ -1,0 +1,17 @@
+{
+  "currency": "GBP",
+  "allowed_currencies": ["GBP"],
+  "customer_required": false,
+  "required_columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "logical_key_fields": ["business_key", "stock_code", "event_date", "customer_id"],
+  "payload_fields": ["quantity", "unit_price", "description", "country", "signed_amount"]
+}
